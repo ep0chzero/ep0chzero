@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="212" viewBox="0 0 880 212" fill="none" role="img" aria-label="Puneeth Raj — Cloud Infrastructure, Automation &amp; ML Systems">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="878" height="210" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="210" rx="12" fill="#0E0F11"/>
+  <rect x="1" y="1" width="878" height="3.5" fill="#E2571A" clip-path="url(#card-clip-dark)"/>
+  <rect x="1" y="1" width="878" height="210" rx="12" stroke="#2C2D30" stroke-width="1.2"/>
+
+  <!-- Top Metadata Bar -->
+  <circle cx="38" cy="37" r="4" fill="#E2571A"/>
+  <text x="52" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#EDEDEC">PUNEETH RAJ</text>
+  <text x="158" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#6B6B65">/</text>
+  <text x="172" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#A1A19B">@ep0chzero</text>
+  <text x="846" y="41" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#A1A19B">HYDERABAD, IN  ·  B.TECH AI &amp; DS</text>
+
+  <line x1="34" y1="57" x2="846" y2="57" stroke="#222325" stroke-width="1"/>
+
+  <!-- Editorial Headline -->
+  <text x="34" y="105" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" letter-spacing="-0.3" fill="#EDEDEC">Cloud Infrastructure, Automation &amp; ML Systems</text>
+
+  <!-- Subtitle -->
+  <text x="34" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#A1A19B">Systems &amp; Operations Engineer building deployment pipelines, resilient Linux infra &amp; AI tooling.</text>
+
+  <!-- Bottom Terminal Strip -->
+  <rect x="34" y="159" width="812" height="32" rx="6" fill="#18191C" stroke="#26272B" stroke-width="1"/>
+  <text x="48" y="179.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#E2571A">$</text>
+  <text x="64" y="179.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#D4D4CE">Accepting that systems are fragile. Automating the recovery.</text>
+  <text x="832" y="179.5" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#8C8C86">ep0chzero.github.io</text>
+</svg>
