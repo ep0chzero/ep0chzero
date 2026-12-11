@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-      <img alt="Puneeth Raj — Cloud Infrastructure, Automation & ML Systems" src="./assets/header-light.svg" width="100%">
+      <img alt="Puneeth Raj | Cloud Infrastructure, Automation & ML Systems" src="./assets/header-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -20,24 +20,25 @@
 
 ### About
 
-Systems &amp; Support Operations Engineer with a B.Tech in AI &amp; Data Science, focused on cloud infrastructure, backend automation, and MLOps.
+Engineer with a B.Tech in AI &amp; Data Science, focused on cloud infrastructure, backend automation, and applied ML systems.
 
-- **Currently** operating enterprise Salesforce Cloud environments at **Tech Mahindra** — troubleshooting distributed REST/SOAP integrations, auditing IAM/SSO/RBAC posture, and building Python + LLM log-validation pipelines before CI/CD releases.
-- **Previously** at **Genpact** (Meta operations), handling production RCA with SQL telemetry, API synchronization bottlenecks, and application security escalations.
-- **Outside work** I build self-hosted tooling, customize Linux/macOS setups, and ship containerized full-stack and ML systems.
+- **Infrastructure &amp; Reliability:** Building automated CI/CD workflows, debugging distributed REST/SOAP integrations, auditing IAM/SSO/RBAC posture, and writing Python + LLM log-triage pipelines.
+- **Full-Stack &amp; Applied AI:** Shipping containerized web services, typed TypeScript/React interfaces, and low-latency FastAPI inference microservices.
+- **Systems Tinkering:** Self-hosting developer tooling, maintaining custom Linux/macOS setups, and automating repetitive workflows.
 
 ---
 
 ### Selected Work
 
-| Project | Stack | Highlights | Links |
+| Project | Problem &amp; Implementation | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Figma-to-React AI Code Generator** | TypeScript, React, Node.js, Gemini API | Parses Figma REST API node trees and synthesizes modular, typed React components with live preview. | [Demo](https://figma-metadata-viewer.pages.dev/) · [Source](https://github.com/ep0chzero/figma-metadata-viewer/tree/ai-code-gen) |
-| **MediSense — Disease Prediction & Drug Recs** | Python, BERT, TensorFlow, FastAPI, React | Multi-model clinical symptom classification and review-driven drug recommendation served via async FastAPI. | [Demo](https://ep0chzero.github.io/major/) · [App](https://github.com/ep0chzero/major) · [ML](https://github.com/ep0chzero/Disease-Prediction-and-Drug-Recommendation-Prototype) |
-| **Job Lifecycle Management Platform** | Next.js, TypeScript, Fastify, Prisma, PostgreSQL, Docker | Containerized multi-tenant platform with JWT/OAuth 2.0, granular RBAC, indexed schemas, and GitHub Actions CI/CD. | [Overview](https://ep0chzero.github.io/#work) |
-| **Real-Time Emotion, Age & Gender Detection** | Python, OpenCV, TensorFlow/Keras, Flask | Per-frame facial emotion and demographic inference pipeline using CNNs streamed via Flask. | [Source](https://github.com/ep0chzero/realtime-emogenage) |
-| **Automated LaTeX Resume Pipeline** | LaTeX, GitHub Actions, GitHub Pages | Auto-compiles `main.tex` on push, deploys PDF to GitHub Pages, and publishes rolling releases. | [PDF](https://ep0chzero.github.io/resumelatex/Puneeth_Raj_Resume.pdf) · [Source](https://github.com/ep0chzero/resumelatex) |
-| **Linux Dotfiles & Suckless Builds** | C, Shell, Arch Linux | Custom-patched `dwm`, `st`, `dmenu`, and reproducible workstation configurations. | [Dotfiles](https://github.com/ep0chzero/dotfiles) · [dwm](https://github.com/ep0chzero/dwm) |
+| **Figma-to-React AI Code Generator** | Eliminates manual UI scaffolding by parsing Figma REST API node trees and synthesizing modular, typed React components with live preview via Gemini AI. | TypeScript, React, Node.js, Gemini API | [Live Demo](https://figma-metadata-viewer.pages.dev/) · [Source](https://github.com/ep0chzero/figma-metadata-viewer/tree/ai-code-gen) |
+| **MediSense (Disease Prediction &amp; Drug Recs)** | Combines fine-tuned BERT symptom classification with review-based drug ranking, served through async FastAPI microservices to a React frontend. | Python, BERT, TensorFlow, FastAPI, React | [Live Demo](https://ep0chzero.github.io/major/) · [App](https://github.com/ep0chzero/major) · [ML](https://github.com/ep0chzero/Disease-Prediction-and-Drug-Recommendation-Prototype) |
+| **Job Lifecycle Management Platform** | Multi-tenant containerized platform with indexed PostgreSQL schemas, JWT/OAuth 2.0 auth, granular RBAC, Docker multi-stage builds, and GitHub Actions CI/CD. | Next.js, TypeScript, Fastify, Prisma, PostgreSQL, Docker | [Case Study](https://ep0chzero.github.io/#work) |
+| **Real-Time Emotion, Age &amp; Gender Detection** | Per-frame facial emotion and demographic inference pipeline using OpenCV DNN and Keras CNNs, streamed live through Flask. | Python, OpenCV, TensorFlow/Keras, Flask | [Source](https://github.com/ep0chzero/realtime-emogenage) |
+| **Automated LaTeX Resume Pipeline** | Eliminates manual PDF exports by compiling `main.tex` on every push via GitHub Actions, deploying to GitHub Pages, and cutting rolling releases. | LaTeX, GitHub Actions, GitHub Pages | [Live PDF](https://ep0chzero.github.io/resumelatex/Puneeth_Raj_Resume.pdf) · [Source](https://github.com/ep0chzero/resumelatex) |
+
+*Also maintaining custom Linux configs and patched suckless builds: [`dotfiles`](https://github.com/ep0chzero/dotfiles) · [`dwm`](https://github.com/ep0chzero/dwm) · [`st`](https://github.com/ep0chzero/st) · [`dmenu`](https://github.com/ep0chzero/dmenu)*
 
 ---
 
@@ -45,11 +46,11 @@ Systems &amp; Support Operations Engineer with a B.Tech in AI &amp; Data Science
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` `TypeScript` `JavaScript (ES6+)` `SQL` `SOQL` `Bash` `C` |
-| **Backend & Web** | `FastAPI` `Fastify` `Flask` `Node.js` `React` `Next.js` `REST & SOAP APIs` |
-| **AI & ML** | `PyTorch` `TensorFlow` `Hugging Face (BERT)` `OpenCV` `CNNs` `LLM Orchestration` |
-| **Cloud & DevOps** | `Docker` `Kubernetes` `Linux (systemd)` `GitHub Actions` `Terraform` `AWS` `GCP` `Nginx` |
-| **Data & Security** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Kafka` `IAM` `OAuth 2.0` `SAML 2.0 SSO` `RBAC` `TLS/SSL` |
+| **Languages** | `Python` `TypeScript` `JavaScript (ES6+)` `SQL` `Bash` `C` |
+| **Backend &amp; Web** | `FastAPI` `Fastify` `Flask` `Node.js` `React` `Next.js` `REST & SOAP APIs` |
+| **AI &amp; ML** | `PyTorch` `TensorFlow` `Hugging Face (BERT)` `OpenCV` `CNNs` `LLM Orchestration` |
+| **Cloud &amp; DevOps** | `Docker` `Kubernetes` `Linux (systemd)` `GitHub Actions` `Terraform` `AWS` `GCP` `Nginx` |
+| **Data &amp; Security** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Kafka` `IAM` `OAuth 2.0` `SAML 2.0 SSO` `RBAC` `TLS/SSL` |
 
 ---
 
