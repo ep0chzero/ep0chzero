@@ -20,11 +20,11 @@
 
 ### About
 
-Systems engineer with a B.Tech in AI &amp; Data Science (GNIT, 2025), working across enterprise IT infrastructure, backend automation, and applied ML.
+Systems engineer with a B.Tech in AI &amp; Data Science, working across enterprise IT infrastructure, backend automation, and applied ML.
 
-- **Tech Mahindra (Systems Engineer (Techforce Analyst), Jun 2026 - Present, Salesforce Techforce):** Support enterprise Linux (Ubuntu), macOS, and Windows environments across Salesforce and M&amp;A orgs (including Informatica) at 99%+ SLA compliance, managing Okta SSO, Active Directory, ServiceNow, GitHub Enterprise, Jamf, and Intune while authoring KCS runbooks and Python/LLM triage scripts.
-- **Genpact (Technical Support Engineer, Oct 2025 - May 2026, Meta IT Support):** Delivered Tier 1/2 endpoint, VPN, network, and collaboration (Google Workspace, Office 365 / M365) support across Windows, macOS, and mobile fleets, administering Active Directory/LDAP access and Jira engineering escalations.
-- **Systems &amp; Automation:** Build containerized web services, Playwright automation CLIs, and FastAPI ML inference backends; maintain custom Arch Linux / suckless setups and automate repetitive workflows with Python, Bash, and GitHub Actions.
+- Support enterprise Linux (Ubuntu), macOS, and Windows environments across global and M&amp;A orgs at 99%+ SLA compliance, managing Okta SSO, Active Directory, ServiceNow, GitHub Enterprise, Jamf, and Intune while authoring KCS runbooks and Python/LLM triage scripts.
+- Previously delivered Tier 1/2 endpoint, VPN, network, and collaboration (Google Workspace, M365) support across Windows, macOS, and mobile fleets, administering Active Directory/LDAP access and Jira engineering escalations.
+- Build containerized web services, Playwright automation CLIs, and FastAPI ML inference backends; maintain custom Arch Linux / suckless setups and automate repetitive workflows with Python, Bash, and GitHub Actions.
 
 ---
 
@@ -56,3 +56,13 @@ Systems engineer with a B.Tech in AI &amp; Data Science (GNIT, 2025), working ac
 | **AI &amp; ML** | `PyTorch` `TensorFlow` `Hugging Face (BERT, RoBERTa)` `OpenCV` `Keras CNNs` `Scikit-learn` `Gemini & Claude APIs` |
 | **Linux, Cloud &amp; DevOps** | `Linux (Arch, Ubuntu, systemd)` `Docker` `GitHub Actions` `AWS` `GCP` `Nginx` `Playwright` `Pytest` |
 | **Data, Identity &amp; ITSM** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Okta SSO` `Active Directory` `LDAP` `ServiceNow` `GitHub Enterprise` `Jamf` `Intune` `M365` `Google Workspace` `OAuth 2.0` `SAML 2.0` `RBAC` |
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ep0chzero/ep0chzero/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ep0chzero/ep0chzero/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/ep0chzero/ep0chzero/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
