@@ -14,12 +14,12 @@
   <text x="52" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#EDEDEC">PUNEETH RAJ</text>
   <text x="158" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#6B6B65">/</text>
   <text x="172" y="41" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.6" fill="#A1A19B">@ep0chzero</text>
-  <text x="846" y="41" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#A1A19B">HYDERABAD, IN  ·  B.TECH AI &amp; DS</text>
+  <text x="846" y="41" text-anchor="end" xml:space="preserve" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#A1A19B">HYDERABAD, IN  ·  B.TECH AI &amp; DS</text>
 
   <line x1="34" y1="57" x2="846" y2="57" stroke="#222325" stroke-width="1"/>
 
   <!-- Editorial Headline -->
-  <text x="34" y="105" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="400" letter-spacing="-0.3" fill="#EDEDEC">Cloud Infrastructure, Automation &amp; ML Systems</text>
+  <text x="34" y="105" font-family="Georgia, 'Liberation Serif', 'Times New Roman', serif" font-size="29" font-weight="400" letter-spacing="-0.2" fill="#EDEDEC">Cloud Infrastructure, Automation &amp; ML Systems</text>
 
   <!-- Subtitle -->
   <text x="34" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#A1A19B">Systems engineering, backend automation, Docker, Linux, and applied ML.</text>
