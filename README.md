@@ -20,9 +20,9 @@
 
 ### About
 
-B.Tech graduate in AI &amp; Data Science working across production support, backend automation, and applied ML.
+Systems engineer with a B.Tech in AI &amp; Data Science, working across enterprise IT infrastructure, backend automation, and applied ML.
 
-- Debug distributed REST/SOAP integrations, SSO/OAuth issues, and production org bugs, documenting verified root-cause fixes in internal KB runbooks.
+- Support enterprise macOS, Windows, and Linux environments across Okta SSO, Active Directory, Jamf, and Intune, documenting verified root-cause fixes in internal KB runbooks.
 - Build containerized web services, TypeScript/React interfaces, Playwright automation CLIs, and FastAPI inference backends.
 - Run custom Linux and macOS setups, self-host small developer tools, and automate repetitive workflows with Python and GitHub Actions.
 
@@ -50,7 +50,7 @@ B.Tech graduate in AI &amp; Data Science working across production support, back
 | **Backend &amp; Web** | `FastAPI` `Fastify` `Flask` `Node.js` `React` `Next.js` `REST & SOAP` |
 | **AI &amp; ML** | `PyTorch` `TensorFlow` `Hugging Face (BERT)` `OpenCV` `Keras CNNs` `Gemini & Claude APIs` |
 | **Cloud &amp; DevOps** | `Docker` `Kubernetes` `Linux (systemd)` `GitHub Actions` `Terraform` `AWS` `GCP` `Nginx` |
-| **Data &amp; Security** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Kafka` `IAM` `OAuth 2.0` `SAML 2.0 SSO` `RBAC` `TLS/SSL` |
+| **Data, Identity &amp; MDM** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Okta SSO` `Active Directory` `LDAP` `Jamf` `Intune` `OAuth 2.0` `RBAC` |
 
 ---
 
