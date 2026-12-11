@@ -22,7 +22,7 @@
 
 Systems engineer with a B.Tech in AI &amp; Data Science, working across enterprise IT infrastructure, backend automation, and applied ML.
 
-- Support enterprise macOS, Windows, and Linux environments across Okta SSO, Active Directory, Jamf, and Intune, documenting verified root-cause fixes in internal KB runbooks.
+- Support enterprise Linux, macOS, and Windows environments across Salesforce and acquired orgs (including Informatica) using Okta SSO, Active Directory, ServiceNow, GitHub Enterprise, Jamf, and Intune, documenting verified fixes in internal KB runbooks.
 - Build containerized web services, TypeScript/React interfaces, Playwright automation CLIs, and FastAPI inference backends.
 - Run custom Linux and macOS setups, self-host small developer tools, and automate repetitive workflows with Python and GitHub Actions.
 
@@ -50,7 +50,7 @@ Systems engineer with a B.Tech in AI &amp; Data Science, working across enterpri
 | **Backend &amp; Web** | `FastAPI` `Fastify` `Flask` `Node.js` `React` `Next.js` `REST & SOAP` |
 | **AI &amp; ML** | `PyTorch` `TensorFlow` `Hugging Face (BERT)` `OpenCV` `Keras CNNs` `Gemini & Claude APIs` |
 | **Cloud &amp; DevOps** | `Docker` `Kubernetes` `Linux (systemd)` `GitHub Actions` `Terraform` `AWS` `GCP` `Nginx` |
-| **Data, Identity &amp; MDM** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Okta SSO` `Active Directory` `LDAP` `Jamf` `Intune` `OAuth 2.0` `RBAC` |
+| **Data, Identity &amp; ITSM** | `PostgreSQL` `Prisma` `MongoDB` `Redis` `Okta SSO` `Active Directory` `ServiceNow` `GitHub Enterprise` `Jamf` `Intune` `RBAC` |
 
 ---
 
